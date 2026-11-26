@@ -17,7 +17,7 @@ I build detection labs, automate incident response and bring security into CI/CD
 
 - 🎯 Looking for a **6-month end-of-studies internship (PFE)** starting **January–February 2027**: SOC & detection, pentest, DevSecOps or networks & infrastructure, in Morocco, France or elsewhere in Europe.
 - 🏆 **Top 1% on TryHackMe** · Cisco CyberOps · CCNA · RHCSA · TryHackMe Junior Penetration Tester
-- 🌍 French (C1) · English (B2) · Arabic (native)
+- 🌍 French (B2) · English (B2) · Arabic (native)
 
 ## What I work on
 
