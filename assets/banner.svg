@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Yassin Achefri — Cybersecurity Engineering Student · SOC · SOAR · DevSecOps · Networking">
+  <defs>
+    <radialGradient id="blobA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 -40) scale(420)">
+      <stop offset="0" stop-color="#6252de" stop-opacity=".38"/><stop offset="1" stop-color="#6252de" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blobB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1180 300) scale(460)">
+      <stop offset="0" stop-color="#36b8aa" stop-opacity=".32"/><stop offset="1" stop-color="#36b8aa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#6ce1d0"/><stop offset="1" stop-color="#b7a9ff"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#151d34"/><stop offset="1" stop-color="#101626"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" rx="18" fill="#0a0e1b"/>
+  <rect width="1280" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#blobA)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#blobB)"/>
+  <rect x=".5" y=".5" width="1279" height="319" rx="18" fill="none" stroke="#abbada" stroke-opacity=".14"/>
+
+  <g font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif">
+    <!-- status pill -->
+    <rect x="64" y="52" width="398" height="32" rx="16" fill="#ffffff" fill-opacity=".03" stroke="#abbada" stroke-opacity=".18"/>
+    <circle cx="84" cy="68" r="4" fill="#73e0b4"/>
+    <text x="98" y="72.5" fill="#9da9c5" font-size="12" font-weight="700" letter-spacing="1.2">SEEKING A 6-MONTH INTERNSHIP · JAN–FEB 2027</text>
+
+    <!-- name -->
+    <text x="62" y="170" font-size="78" font-weight="700" letter-spacing="-3" fill="#f5f6fb">Yassin <tspan fill="url(#nameGrad)">Achefri.</tspan></text>
+
+    <!-- role -->
+    <text x="66" y="214" fill="#bff3ea" font-size="18" font-weight="700">SOC &amp; Detection · Pentest · SOAR Automation · DevSecOps · Networking</text>
+    <text x="66" y="248" fill="#a0abc3" font-size="15">Cybersecurity engineering student · ENSA Khouribga · Casablanca, Morocco</text>
+  </g>
+
+  <!-- right art -->
+  <g transform="translate(1010 160)">
+    <ellipse rx="210" ry="120" fill="none" stroke="#6be1d1" stroke-opacity=".16" transform="rotate(-18)"/>
+    <ellipse rx="250" ry="150" fill="none" stroke="#a79bff" stroke-opacity=".12" transform="rotate(30)"/>
+    <!-- shield -->
+    <path d="M0 -78 L58 -56 V-6 C58 36 30 62 0 76 C-30 62 -58 36 -58 -6 V-56 Z" fill="#11182a" stroke="#6be1d1" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M-22 -2 L-6 14 L26 -20" fill="none" stroke="#6be1d1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif">
+    <g transform="translate(1076 56)">
+      <rect width="180" height="54" rx="12" fill="url(#card)" stroke="#adb7dc" stroke-opacity=".2"/>
+      <rect x="12" y="11" width="32" height="32" rx="9" fill="#6be1d1" fill-opacity=".12"/>
+      <circle cx="28" cy="27" r="6" fill="none" stroke="#6be1d1" stroke-width="2"/><circle cx="28" cy="27" r="2" fill="#6be1d1"/>
+      <text x="54" y="25" fill="#f5f6fb" font-size="13" font-weight="700">Blue Team</text>
+      <text x="54" y="41" fill="#8794b4" font-size="10.5">SIEM · SOAR · Detection</text>
+    </g>
+    <g transform="translate(770 40)">
+      <rect width="180" height="54" rx="12" fill="url(#card)" stroke="#adb7dc" stroke-opacity=".2"/>
+      <rect x="12" y="11" width="32" height="32" rx="9" fill="#f5a65b" fill-opacity=".13"/>
+      <circle cx="28" cy="27" r="7" fill="none" stroke="#f5a65b" stroke-width="2"/><path d="M28 16 V22 M28 32 V38 M17 27 H23 M33 27 H39" stroke="#f5a65b" stroke-width="2"/>
+      <text x="54" y="25" fill="#f5f6fb" font-size="13" font-weight="700">Pentest</text>
+      <text x="54" y="41" fill="#8794b4" font-size="10.5">OWASP · Burp · Metasploit</text>
+    </g>
+    <g transform="translate(790 222)">
+      <rect width="180" height="54" rx="12" fill="url(#card)" stroke="#adb7dc" stroke-opacity=".2"/>
+      <rect x="12" y="11" width="32" height="32" rx="9" fill="#a79bff" fill-opacity=".15"/>
+      <path d="M28 18 L36 21 V27 C36 32 32 35 28 37 C24 35 20 32 20 27 V21 Z" fill="none" stroke="#b3aaff" stroke-width="2"/>
+      <text x="54" y="25" fill="#f5f6fb" font-size="13" font-weight="700">DevSecOps</text>
+      <text x="54" y="41" fill="#8794b4" font-size="10.5">SAST · SCA · DAST</text>
+    </g>
+    <text x="1010" y="300" text-anchor="middle" fill="#64718f" font-size="10" letter-spacing="4">DETECT / AUTOMATE / SECURE</text>
+  </g>
+</svg>
